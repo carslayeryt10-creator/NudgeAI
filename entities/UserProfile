@@ -1,0 +1,74 @@
+{
+  "name": "UserProfile",
+  "type": "object",
+  "properties": {
+    "goal": {
+      "type": "string",
+      "enum": [
+        "study",
+        "work",
+        "reduce_screen_time"
+      ]
+    },
+    "daily_focus_target": {
+      "type": "number",
+      "description": "Daily focus target in minutes",
+      "default": 120
+    },
+    "blocked_sites": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "onboarding_completed": {
+      "type": "boolean",
+      "default": false
+    },
+    "current_streak": {
+      "type": "number",
+      "default": 0
+    },
+    "longest_streak": {
+      "type": "number",
+      "default": 0
+    },
+    "total_xp": {
+      "type": "number",
+      "default": 0
+    },
+    "total_focus_minutes": {
+      "type": "number",
+      "default": 0
+    },
+    "total_sessions": {
+      "type": "number",
+      "default": 0
+    },
+    "last_session_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "pomodoro_work": {
+      "type": "number",
+      "default": 25
+    },
+    "pomodoro_break": {
+      "type": "number",
+      "default": 5
+    },
+    "sound_enabled": {
+      "type": "boolean",
+      "default": true
+    },
+    "notifications_enabled": {
+      "type": "boolean",
+      "default": true
+    },
+    "strict_mode": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": []
+}
